@@ -1,7 +1,7 @@
 <p align="center">
   <img src="docs/assets/robogeo-icon.svg" width="96" alt="RoboGeo">
 </p>
-
+ 
 <h1 align="center">RoboGeo</h1>
 
 <p align="center">
